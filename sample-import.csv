@@ -1,0 +1,11 @@
+Student ID,Student Name,Stream,Programme,Cohort,Year,Attendance (%),Semester,Course Code,Course Name,Credits,Grade,Category,Result Status,CGPA Group,Programme Complete
+DEMO201,Sample Student One,Computing,Computer Science,2025,1,91,1,CS101,Programming Fundamentals,3,A,Programme,Final,CS101,false
+DEMO201,Sample Student One,Computing,Computer Science,2025,1,91,1,MA101,Discrete Mathematics,4,B,Programme,Final,MA101,false
+DEMO201,Sample Student One,Computing,Computer Science,2025,1,91,1,CS103,Digital Systems,3,A,Programme,Final,CS103,false
+DEMO201,Sample Student One,Computing,Computer Science,2025,1,91,1,CS105,Data Structures,3,B,Programme,Final,CS105,false
+DEMO201,Sample Student One,Computing,Computer Science,2025,1,91,2,CS201,Database Systems,3,A,Programme,Final,CS201,false
+DEMO202,Sample Student Two,Computing,Data Science,2024,2,73,3,DS201,Probability,4,C,Programme,Final,DS201,false
+DEMO202,Sample Student Two,Computing,Data Science,2024,2,73,3,DS203,Statistics,3,B,Programme,Final,DS203,false
+DEMO202,Sample Student Two,Computing,Data Science,2024,2,73,3,DS205,Data Structures,3,D,Programme,Provisional,DS205,false
+DEMO203,Sample Student Three,Electronics & Electrical,Electronics,2023,3,84,5,EC301,Signals and Systems,4,B,Programme,Final,EC301,false
+DEMO203,Sample Student Three,Electronics & Electrical,Electronics,2023,3,84,5,EC303,Microprocessors,3,A,Programme,Final,EC303,false
